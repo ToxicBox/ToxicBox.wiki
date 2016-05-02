@@ -1,7 +1,5 @@
 # ToxicBox
 
-<h2>Current version 1.0.7</h2>
-
 Bower: bower install toxicbox --save
 
 This is a jQuery plug-in. It displays pictures, containers, and notifications in a popup window. They will have unified style which can be adjusted to the individual site design. Plug-in is under development, so some bugs may still be present.
