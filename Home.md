@@ -14,6 +14,7 @@ It is similar to other “lightbox jquery” plug-ins, but it is written from sc
 <li><span>Mobile-Friendly</span></li>
 <li><span>Display of related images</span></li>
 <li><span>Advanced loading of consecutive images</span></li>
+<li><span>Gallery grouping</span></li>
 <li><span>Display of single images</span></li>
 <li><span>Display of containers (div, section...)</span></li>
 <li><span>Display of notifications</span></li>
